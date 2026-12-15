@@ -377,3 +377,5 @@ For deeper details, read these in `docs/`:
 - `eigenai-reference.md` — EigenAI API, grant auth flow, signature verification
 - `eigencompute-reference.md` — Dockerfile requirements, CLI commands, env vars
 - `README.md` — Setup instructions, troubleshooting
+
+Go-to-market notes (not engineering) live in ATLAS.md, GTM.md and LOG.md; coding agents can ignore them.
